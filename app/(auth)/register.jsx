@@ -50,6 +50,12 @@ export default function Register() {
       subtitle: "Proceso de matrícula y consultas",
       icon: "school-outline",
     },
+    {
+      id: "rector",
+      title: "Rector",
+      subtitle: "Dirección institucional y supervisión académica",
+      icon: "business-outline",
+    },
   ];
 
   const formik = useFormik({

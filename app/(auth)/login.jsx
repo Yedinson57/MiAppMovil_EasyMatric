@@ -14,6 +14,7 @@ const ROLES = [
   { id: "student", label: "Student", icon: "school-outline" },
   { id: "teacher", label: "Teacher", icon: "person-outline" },
   { id: "admin", label: "Admin", icon: "shield-checkmark-outline" },
+  { id: "rector", label: "Rector", icon: "briefcase-outline" },
 ];
 
 // Diccionario de usuarios demo válidos
@@ -32,6 +33,11 @@ const DEMO_USERS = {
     password: "aprendiz789",
     role: "student",
     route: "/(protected)/(students)",
+  },
+  "rector@soy.easymatric.edu": {
+    password: "rector123",
+    role: "rector",
+    route: "/(protected)/(rector)/(portal)",
   },
 };
 
@@ -97,6 +103,8 @@ export default function Login() {
         admin: "Admin",
         teacher: "Teacher",
         student: "Student",
+        rector: "Rector", // Agregado el rol
+        
       };
       setEmailError(
         `Este correo pertenece al rol ${rolesNombres[user.role]}. Selecciona ese rol arriba.`
